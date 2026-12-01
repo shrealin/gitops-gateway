@@ -17,7 +17,7 @@
     "vitepress": "1.6.4"
   },
   "dependencies": {
-    "@lucide/vue": "^1.72.0",
+    "@lucide/vue": "^1.83.0",
     "vue": "3.5.45"
   },
   "overrides": {
